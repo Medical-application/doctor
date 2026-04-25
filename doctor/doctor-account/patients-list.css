@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Tajawal', sans-serif;
+}
+
+.main {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #eef5fb;
+    display: flex;
+}
+
+.container {
+    min-height: 100vh;
+    width: 78%;
+    display: flex;
+    flex-direction: column;
+    padding: 35px 40px;
+    direction: rtl;
+    gap: 25px;
+}
+
+.page-header h2 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #0f2744;
+}
+
+.page-header p {
+    font-size: 14px;
+    color: #1a6eb5;
+    font-weight: 500;
+}
+
+.search-box {
+    height: 44px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid rgba(26, 110, 181, 0.2);
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    padding: 0 16px;
+    gap: 10px;
+    width: 100%;
+}
+
+.search-box i {
+    color: #1a6eb5;
+    font-size: 15px;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 15px;
+    color: #0f2744;
+    text-align: right;
+}
+
+.search-box input::placeholder {
+    color: #a0b4c8;
+}
+
+.patients-grid {
+    display: flex;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.patient-card {
+    width: 230px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 16px rgba(15, 39, 68, 0.08);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+    transition: box-shadow 0.25s;
+}
+
+.patient-card:hover {
+    box-shadow: 0 8px 24px rgba(26, 110, 181, 0.15);
+}
+
+.pat-avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: #e8f2fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pat-avatar i {
+    font-size: 26px;
+    color: #1a6eb5;
+}
+
+.patient-card h3 {
+    font-size: 16px;
+    font-weight: 800;
+    color: #0f2744;
+}
+
+.patient-card .info {
+    font-size: 13px;
+    color: #1a6eb5;
+    font-weight: 500;
+}
+
+.patient-card .phone {
+    font-size: 13px;
+    color: #6b8aab;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-view {
+    width: 100%;
+    height: 38px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    background-color: #1a6eb5;
+    color: #ffffff;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.15);
+    transition: background 0.25s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-view:hover {
+    background-color: #0f2744;
+}

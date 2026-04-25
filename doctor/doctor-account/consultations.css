@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Tajawal', sans-serif;
+}
+
+.main {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #eef5fb;
+    display: flex;
+}
+
+.container {
+    min-height: 100vh;
+    width: 78%;
+    display: flex;
+    flex-direction: column;
+    padding: 35px 40px;
+    direction: rtl;
+    gap: 25px;
+}
+
+.page-header h2 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #0f2744;
+}
+
+.page-header p {
+    font-size: 14px;
+    color: #1a6eb5;
+    font-weight: 500;
+}
+
+.consultations-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.consult-card {
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 16px rgba(15, 39, 68, 0.08);
+    padding: 20px 25px;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    transition: box-shadow 0.25s;
+}
+
+.consult-card:hover {
+    box-shadow: 0 8px 24px rgba(26, 110, 181, 0.15);
+}
+
+.consult-left {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 15px;
+}
+
+.pat-avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background-color: #e8f2fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.pat-avatar i {
+    font-size: 22px;
+    color: #1a6eb5;
+}
+
+.consult-info h3 {
+    font-size: 16px;
+    font-weight: 800;
+    color: #0f2744;
+}
+
+.consult-info p {
+    font-size: 13px;
+    color: #6b8aab;
+    font-weight: 500;
+    margin-top: 4px;
+    max-width: 400px;
+}
+
+.consult-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.consult-date {
+    font-size: 13px;
+    color: #1a6eb5;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 12px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.badge.pending  { background-color: rgba(243, 156, 18, 0.15);  color: #f39c12; }
+.badge.answered { background-color: rgba(26, 188, 156, 0.15);  color: #1abc9c; }
+.badge.closed   { background-color: rgba(26, 110, 181, 0.15);  color: #1a6eb5; }
+
+.btn-reply {
+    height: 34px;
+    padding: 0 16px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background-color: #1a6eb5;
+    color: #ffffff;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.15);
+    transition: background 0.25s;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.btn-reply:hover {
+    background-color: #0f2744;
+}
